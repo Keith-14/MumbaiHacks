@@ -1,0 +1,24 @@
+# create .gitignore with required entries
+@"
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Certificates & keys
+aiven-ca.pem
+*.pem
+*.key
+*.crt
+
+# Node / build
+node_modules/
+.next/
+dist/
+out/
+
+# Logs / OS / IDE
+*.log
+.DS_Store
+.vscode/
+"@ | Out-File -Encoding utf8 .gitignore

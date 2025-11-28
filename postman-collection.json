@@ -1,0 +1,72 @@
+{
+  "info": {
+    "name": "Financial Coaching API",
+    "description": "API endpoints for user registration and financial profile management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/register",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "register"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"John Doe\",\n  \"email\": \"john@example.com\",\n  \"initial_balance\": 5000,\n  \"avg_monthly_income\": 3500,\n  \"income_frequency\": \"biweekly\",\n  \"currency\": \"USD\"\n}"
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/users",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "users"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register Another User (Gig Worker)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/register",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "auth", "register"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sarah Smith\",\n  \"email\": \"sarah.gig@example.com\",\n  \"initial_balance\": 2500,\n  \"avg_monthly_income\": 2800,\n  \"income_frequency\": \"variable\",\n  \"currency\": \"USD\"\n}"
+        }
+      },
+      "response": []
+    }
+  ]
+}
